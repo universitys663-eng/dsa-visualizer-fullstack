@@ -4,9 +4,9 @@ An interactive full-stack playground for learning Stack, Queue, and Singly Linke
 
 ## Links
 
-- Live Website: _Deploy with Vercel to add the verified URL_
-- Backend API: _Deploy with Render to add the verified URL_
-- GitHub Repository: _Add the repository URL after creation_
+- Live Website: https://dsa-visualizer-fullstack.vercel.app/
+- Backend API: https://dsa-visualizer-api-6jyg.onrender.com/
+- GitHub Repository: https://github.com/universitys663-eng/dsa-visualizer-fullstack
 
 ## Features
 
